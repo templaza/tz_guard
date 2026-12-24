@@ -358,7 +358,7 @@ class TZ_Guard_Browser_Detect {
 				// this extracts just the browser name from the string
                 $r= array();
                 preg_match('/^[^0-9][a-z]*-*\ *[a-z]*\ *[a-z]*$/', $s_browser, $r );
-				$s_browser = $r[0];
+				$s_browser = $r[0] ?? '';
 				$version_number = $this->browser_version( $browser_user_agent, $s_browser );
 				// then uncomment this part
 				//$s_browser = '';//deletes the last array item in case the browser was not a match
